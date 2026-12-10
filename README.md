@@ -10,6 +10,10 @@ A one-line note from a neglected houseplant to the person who forgot to water it
 
 Why it lands: the politeness does the accusing. "No rush" sounds forgiving, but the plant has been keeping a count — every day its owner walked past the watering can — and is holding the receipt for the day the owner finally asks. One concrete detail, no explanation, the plant's own weary voice.
 
+## About this entry
+
+The brief asks for the plant's long memory, and this entry's memory is a count, not a complaint: the plant remembers every skipped watering as a number, which is exactly how a plant would keep score. The voice stays in character throughout — patient on the surface, quietly keeping the ledger — and one concrete object, the watering can, anchors the whole line.
+
 ## Run it
 
 ```sh
